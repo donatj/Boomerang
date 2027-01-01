@@ -3,9 +3,8 @@ updates:
 - package-ecosystem: composer
   directory: "/"
   schedule:
-    interval: monthly
+    interval: quarterly
   versioning-strategy: "increase"
-  open-pull-requests-limit: 5
 - package-ecosystem: "github-actions"
   directory: "/"
   schedule:
